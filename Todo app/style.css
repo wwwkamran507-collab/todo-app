@@ -1,0 +1,105 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card{ 
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 400px;
+    width: 400px;
+    box-shadow: rgba (0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+#header >h1{ 
+    text-align: center;
+    font-family: algerian;
+    font-weight: 1000;
+    font-size: x-large;
+   color: orange;
+   
+}
+
+#header > div >input{ 
+    height: 30px;
+    width: 80%;
+    padding-left: 10px;
+    border: 2px solid rgb(231, 14, 14);
+    border-radius: 8px;
+}
+
+#header > div > button{ 
+      width: 15%;
+    height: 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: rgb(228, 10, 10);
+    color: white;
+    border: none;
+}
+
+#header > div >input:focus{
+    outline: none;
+}
+
+#footer{
+    height: 300px;
+    width: 100%;
+    overflow: auto;
+}
+
+#footer > ul {
+    list-style-type: none;
+    margin-top: 5px;
+}
+
+
+#footer > ul > li {
+     margin-bottom: 5px;
+     padding: 10px;
+     cursor: pointer;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     font-family: arial;
+     font-size: medium;
+     color: rgb(193, 112, 218);
+    
+}
+
+#footer > ul > li:hover {
+    background-color: aliceblue;
+    
+}
+
+.fa-pen-to-square {
+    color: rgba(54, 185, 54, 0.671);
+}
+
+.fa-trash {
+    color: rgb(38, 0, 255);
+}
+
+ button{ 
+    height: 30px;
+    width: 100%;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(226, 143, 19);
+    color: rgb(102, 38, 38);
+
+}
